@@ -8,7 +8,7 @@
             "translate": "advancement.dungeons_arise.find_fishing_hut.desc"
         },
         "icon": {
-            "item": "minecraft:fishing_rod"
+            "id": "minecraft:fishing_rod"
         },
         "frame": "task",
         "show_toast": true,

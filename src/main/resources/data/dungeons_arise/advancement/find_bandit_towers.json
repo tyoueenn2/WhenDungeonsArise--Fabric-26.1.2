@@ -8,7 +8,7 @@
             "translate": "advancement.dungeons_arise.find_bandit_towers.desc"
         },
         "icon": {
-            "item": "minecraft:lantern"
+            "id": "minecraft:lantern"
         },
         "frame": "task",
         "show_toast": true,

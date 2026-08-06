@@ -8,7 +8,7 @@
             "translate": "advancement.dungeons_arise.find_lighthouse.desc"
         },
         "icon": {
-            "item": "minecraft:redstone_lamp"
+            "id": "minecraft:redstone_lamp"
         },
         "frame": "task",
         "show_toast": true,

@@ -8,7 +8,7 @@
             "translate": "advancement.dungeons_arise.find_small_prairie_house.desc"
         },
         "icon": {
-            "item": "minecraft:furnace"
+            "id": "minecraft:furnace"
         },
         "frame": "task",
         "show_toast": true,

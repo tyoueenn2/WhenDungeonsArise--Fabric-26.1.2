@@ -8,7 +8,7 @@
             "translate": "advancement.dungeons_arise.find_plague_asylum.desc"
         },
         "icon": {
-            "item": "minecraft:splash_potion"
+            "id": "minecraft:splash_potion"
         },
         "frame": "task",
         "show_toast": true,

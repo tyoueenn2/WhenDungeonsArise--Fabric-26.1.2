@@ -8,7 +8,7 @@
             "translate": "advancement.dungeons_arise.find_wishing_well.desc"
         },
         "icon": {
-            "item": "minecraft:melon_slice"
+            "id": "minecraft:melon_slice"
         },
         "frame": "task",
         "show_toast": true,

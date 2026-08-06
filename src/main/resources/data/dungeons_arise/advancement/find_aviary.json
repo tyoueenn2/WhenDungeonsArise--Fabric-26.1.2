@@ -8,7 +8,7 @@
             "translate": "advancement.dungeons_arise.find_aviary.desc"
         },
         "icon": {
-            "item": "minecraft:phantom_membrane"
+            "id": "minecraft:phantom_membrane"
         },
         "frame": "task",
         "show_toast": true,

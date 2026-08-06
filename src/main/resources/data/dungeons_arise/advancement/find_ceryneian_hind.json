@@ -8,7 +8,7 @@
             "translate": "advancement.dungeons_arise.find_ceryneian_hind.desc"
         },
         "icon": {
-            "item": "minecraft:bone"
+            "id": "minecraft:bone"
         },
         "frame": "task",
         "show_toast": true,

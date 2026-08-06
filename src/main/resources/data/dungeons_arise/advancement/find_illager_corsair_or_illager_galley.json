@@ -1,7 +1,7 @@
 {
   "display": {
     "icon": {
-      "item": "minecraft:tropical_fish"
+      "id": "minecraft:tropical_fish"
     },
     "title": {
       "translate": "advancement.dungeons_arise.find_illager_corsair_or_illager_galley.title",
