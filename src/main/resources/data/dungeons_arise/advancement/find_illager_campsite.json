@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "dungeons_arise:illager_campsite"
+                "structures": "dungeons_arise:illager_campsite"
               }
             }
           }

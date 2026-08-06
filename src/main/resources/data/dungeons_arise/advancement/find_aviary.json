@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "dungeons_arise:aviary"
+                "structures": "dungeons_arise:aviary"
               }
             }
           }

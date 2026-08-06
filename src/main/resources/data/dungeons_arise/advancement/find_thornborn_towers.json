@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "dungeons_arise:thornborn_towers"
+                "structures": "dungeons_arise:thornborn_towers"
               }
             }
           }

@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "dungeons_arise:heavenly_challenger"
+                "structures": "dungeons_arise:heavenly_challenger"
               }
             }
           }

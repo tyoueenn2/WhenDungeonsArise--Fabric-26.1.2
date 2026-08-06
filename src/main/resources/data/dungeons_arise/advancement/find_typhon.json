@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "dungeons_arise:typhon"
+                "structures": "dungeons_arise:typhon"
               }
             }
           }

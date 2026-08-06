@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "dungeons_arise:wishing_well"
+                "structures": "dungeons_arise:wishing_well"
               }
             }
           }

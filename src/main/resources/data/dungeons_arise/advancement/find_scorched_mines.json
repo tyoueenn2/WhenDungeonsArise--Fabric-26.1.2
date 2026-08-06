@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "dungeons_arise:scorched_mines"
+                "structures": "dungeons_arise:scorched_mines"
               }
             }
           }

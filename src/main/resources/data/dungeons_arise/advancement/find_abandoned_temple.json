@@ -25,7 +25,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "dungeons_arise:abandoned_temple"
+                "structures": "dungeons_arise:abandoned_temple"
               }
             }
           }

@@ -26,7 +26,7 @@
             "entity": "this",
             "predicate": {
               "location": {
-                "structure": "dungeons_arise:bathhouse"
+                "structures": "dungeons_arise:bathhouse"
               }
             }
           }

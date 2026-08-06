@@ -20,7 +20,7 @@
     "show_toast": true,
     "announce_to_chat": false,
     "hidden": false,
-    "background": "dungeons_arise:textures/wda_background.png"
+    "background": "dungeons_arise:wda_background"
   },
   "criteria": {
     "WDA": {
